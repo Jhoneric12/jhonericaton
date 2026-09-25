@@ -16,12 +16,12 @@ export default function Home() {
       <Navbar />
       <div className="z-0">
         <Hero />
+        <AboutMe />
         {/* <Stack /> */}
         <Socials />
         <Email />
         <Works />
         <Timeline />
-        <AboutMe />
         <Footer />
         <MyName />
       </div>

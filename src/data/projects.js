@@ -80,21 +80,41 @@ export const Projects = [
 export const timelineData = [
   {
     id: 1,
-    year: "April 2025 — Present",
-    title: "Full Stack Web and Mobile Developer",
-    subtitle: "Dynamic Global Soft Inc.",
-    description:
-      "Working as a Full Stack Web and Mobile Developer — building and maintaining web portals and mobile applications, covering frontend development with React and React Native, and backend development with ExpressJs and MySql.",
+    year: "June 2026 — Present",
+    title: "ReactJS Developer",
+    subtitle: "Blackfort PH",
+    description: [
+      "Developing the frontend of a Governance, Risk, and Compliance (GRC) tool MVP for ATRAM Trust Corporation.",
+      "Building responsive and reusable user interfaces using ReactJS, TypeScript, Ant Design, Axios, and Tanstack Query.",
+      "Translating business requirements, user stories, and designs into functional frontend features.",
+      "Collaborating with backend developers, product owners, business analysts, consultants, and stakeholders throughout the development process.",
+    ],
     icon: MdWork,
     type: "work",
   },
   {
     id: 2,
+    year: "April 2025 — June 2026",
+    title: "Full Stack Web and Mobile Developer",
+    subtitle: "Dynamic Global Soft Inc.",
+    description: [
+      "Developed and maintained web portals using ReactJS and backend services using Node.js, ExpressJS and MySQL.",
+      "Built mobile applications using React Native and Expo.",
+      "Worked on event management system, IoT monitoring, and e-learning applications.",
+    ],
+    icon: MdWork,
+    type: "work",
+  },
+  {
+    id: 3,
     year: "2021 — 2025",
     title: "Bachelor of Science in Information Technology",
     subtitle: "University of Rizal System",
-    description:
-      "Pursued a BSIT degree that sharpened problem-solving, software design, and development skills — turning passion into structured, professional knowledge.",
+    description: [
+      "Developed foundational knowledge in software development, programming, and database management.",
+      "Strengthened problem-solving and software design skills through academic projects.",
+      "Gained practical experience building applications as part of coursework and projects.",
+    ],
     icon: MdSchool,
     type: "education",
   },

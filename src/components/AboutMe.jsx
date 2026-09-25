@@ -10,9 +10,32 @@ import { fadeUp, fadeRight, stagger } from "@/utils/animations";
 
 export default function AboutMe() {
   const quickStats = [
-    { id: 1, value: "2+", label: "Years Building and Learning" },
+    { id: 1, value: "2+", label: "Years of Professional Experience" },
     { id: 2, value: "4+", label: "Projects Delivered" },
     { id: 3, value: "6+", label: "Core Tech Stacks" },
+  ];
+
+  const infoList = [
+    {
+      id: 1,
+      title: "Expertise",
+      description: "Frontend Development, Backend Development, API Development",
+    },
+    {
+      id: 2,
+      title: "Location",
+      description: "Antipolo, Rizal, Philippines",
+    },
+    {
+      id: 3,
+      title: "Degree",
+      description: "BS in Information Technology, University of Rizal System",
+    },
+    {
+      id: 4,
+      title: "Email",
+      description: "jhonericaton@gmail.com",
+    },
   ];
 
   return (
@@ -30,28 +53,27 @@ export default function AboutMe() {
             Hi there!
           </motion.h1>
           <motion.p variants={fadeUp} className="text-main-color dark:text-title-color leading-7 md:leading-8">
-            I am <span className="text-accent-color font-medium">Jhon Eric Aton</span>, a passionate coder hailing from
-            Antipolo, Rizal. I graduated at the{" "}
-            <span className="text-accent-color font-medium">University of Rizal System</span>, with a{" "}
-            <span className="text-accent-color font-medium">Bachelor of Science in Information Technology</span>.
+            I am <span className="text-accent-color font-medium">Jhon Eric Aton</span>, a software developer with{" "}
+            <span className="text-accent-color font-medium">2+ years of experience</span> building full-stack
+            applications, from responsive user interfaces to reliable backend services and APIs.
           </motion.p>
           <motion.p variants={fadeUp} className="text-main-color dark:text-title-color leading-7 md:leading-8">
-            My coding adventure began in 2021, sparked by a fascination with crafting websites and exploring the vast
-            world of programming languages. Since then, my journey has been driven by a desire to not just code, but to
-            create.
+            I specialize in <span className="text-accent-color font-medium">full-stack development</span>, with a strong
+            focus on creating clean, responsive, and user-friendly interfaces. I also work with{" "}
+            <span className="text-accent-color font-medium">backend systems, RESTful APIs, and database design</span> to
+            build applications that are scalable, maintainable, and reliable.
           </motion.p>
-          <motion.p variants={fadeUp} className="text-main-color dark:text-title-color leading-7 md:leading-8">
-            This portfolio showcases the projects I've poured my heart and skills into, each one a stepping stone on my
-            path to becoming a skilled developer. Dive in and explore the applications, websites, or innovative
-            solutions I've built – a testament to my dedication and ever-evolving skillset.
-          </motion.p>
-
-          <motion.p variants={fadeUp} className="text-main-color/90 dark:text-title-color/90 leading-7 md:leading-8">
-            I enjoy transforming ideas into practical digital products by blending thoughtful UI, clean backend logic,
-            and scalable architecture. My focus is on building software that is fast, reliable, and genuinely useful for
-            the people who use it.
-          </motion.p>
-
+          <motion.div variants={fadeUp} className="grid w-full gap-3 sm:grid-cols-2">
+            {infoList.map((item) => (
+              <div
+                key={item.id}
+                className="rounded-xl border duration-300 transition-all hover:border-accent-color/30 hover:shadow-md dark:hover:border-accent-color/30 border-main-color/15 bg-white/40 p-4 backdrop-blur-sm dark:border-title-color/20 dark:bg-white/5"
+              >
+                <h2 className="text-accent-color text-sm font-bold uppercase tracking-wide">{item.title}</h2>
+                <p className="text-main-color dark:text-title-color mt-1 text-sm leading-6">{item.description}</p>
+              </div>
+            ))}
+          </motion.div>
           <motion.div variants={fadeUp} className="grid w-full gap-3 pt-2 sm:grid-cols-3">
             {quickStats.map((item) => (
               <div
@@ -63,7 +85,6 @@ export default function AboutMe() {
               </div>
             ))}
           </motion.div>
-
           <motion.div variants={fadeUp} className="flex flex-wrap items-center gap-6 pt-2">
             <Link target="_blank" rel="noopener noreferrer" href={"/JHON_ERIC_ATON.pdf"}>
               <Button btnText={"Download CV"} />
@@ -86,8 +107,9 @@ export default function AboutMe() {
               <span className="text-accent-color">What I focus</span> on today
             </h1>
             <p className="text-main-color dark:text-title-color mt-3 text-sm leading-7 md:text-base">
-              Building responsive interfaces, developing API-driven systems, and continuously improving performance,
-              accessibility, and maintainability across every project I ship.
+              Developing full-stack applications with clean frontend interfaces, reliable backend logic, RESTful API
+              design, and well-structured database schemas — while continuously improving performance, accessibility,
+              and maintainability across every project I ship.
             </p>
           </div>
 

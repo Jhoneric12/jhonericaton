@@ -64,7 +64,11 @@ export default function Timeline() {
                     <div className="my-3 w-8 h-0.5 bg-accent-color/50 rounded-full" />
 
                     {/* Description */}
-                    <p className="text-sub-title-color dark:text-text-color leading-7 text-sm">{item.description}</p>
+                    <ul className="list-disc space-y-1 pl-5 text-sm leading-6 text-sub-title-color dark:text-text-color">
+                      {item.description.map((description, index) => (
+                        <li key={index}>{description}</li>
+                      ))}
+                    </ul>
                   </div>
                 </div>
 
