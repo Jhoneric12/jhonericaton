@@ -13,31 +13,35 @@
 .portfolio-bg {
   background-color: var(--portfolio-bg);
   background-image:
-    radial-gradient(circle at 10% 12%, rgba(75, 216, 213, 0.2), transparent 34%),
-    radial-gradient(circle at 88% 10%, rgba(39, 55, 77, 0.14), transparent 34%),
-    radial-gradient(circle at 52% 48%, rgba(75, 216, 213, 0.12), transparent 42%),
-    radial-gradient(circle at 15% 86%, rgba(39, 55, 77, 0.1), transparent 36%),
-    radial-gradient(circle at 86% 84%, rgba(75, 216, 213, 0.14), transparent 36%),
-    linear-gradient(170deg, rgba(255, 245, 238, 0.9) 0%, rgba(221, 230, 237, 0.45) 52%, rgba(255, 245, 238, 0.82) 100%),
-    url("/portfolio-bg-light.svg");
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center top;
+    radial-gradient(circle at 10% 12%, rgba(75, 216, 213, 0.22), transparent 38%),
+    radial-gradient(circle at 90% 8%, rgba(75, 216, 213, 0.14), transparent 34%),
+    radial-gradient(circle at 50% 60%, rgba(75, 216, 213, 0.08), transparent 45%),
+    radial-gradient(circle at 15% 90%, rgba(39, 55, 77, 0.08), transparent 36%),
+    radial-gradient(circle, rgba(39, 55, 77, 0.06) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    22px 22px;
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, repeat;
+  background-attachment: fixed;
   overflow-x: clip;
 }
 
 .dark .portfolio-bg {
   background-image:
-    radial-gradient(circle at 12% 14%, rgba(75, 216, 213, 0.2), transparent 36%),
-    radial-gradient(circle at 88% 10%, rgba(221, 230, 237, 0.11), transparent 34%),
-    radial-gradient(circle at 50% 46%, rgba(75, 216, 213, 0.1), transparent 42%),
-    radial-gradient(circle at 14% 84%, rgba(221, 230, 237, 0.08), transparent 36%),
-    radial-gradient(circle at 84% 86%, rgba(75, 216, 213, 0.12), transparent 36%),
-    linear-gradient(170deg, rgba(39, 55, 77, 0.62) 0%, rgba(24, 36, 55, 0.48) 52%, rgba(31, 43, 62, 0.62) 100%),
-    url("/portfolio-bg-dark.svg");
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center top;
+    radial-gradient(circle at 10% 12%, rgba(75, 216, 213, 0.16), transparent 38%),
+    radial-gradient(circle at 90% 8%, rgba(75, 216, 213, 0.1), transparent 34%),
+    radial-gradient(circle at 50% 60%, rgba(75, 216, 213, 0.06), transparent 45%),
+    radial-gradient(circle at 15% 90%, rgba(221, 230, 237, 0.05), transparent 36%),
+    radial-gradient(circle, rgba(221, 230, 237, 0.05) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    22px 22px;
   min-height: 100vh;
 }
 

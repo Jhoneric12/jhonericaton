@@ -3,6 +3,9 @@ import Hustle from "../assets/Hustle.png";
 import WorldbexWeb from "../assets/Worldbex.png";
 import WorldbexMobile from "../assets/Worldbex Mobile.png";
 import { MdSchool, MdWork } from "react-icons/md";
+import BlackfortLogo from "../assets/blackfort.png";
+import DGSILogo from "../assets/logo_dynamic_icon.png";
+import URSLogo from "../assets/URS logo.png";
 
 const companyName = "Dynamic Global Soft Inc.";
 
@@ -89,7 +92,7 @@ export const timelineData = [
       "Translating business requirements, user stories, and designs into functional frontend features.",
       "Collaborating with backend developers, product owners, business analysts, consultants, and stakeholders throughout the development process.",
     ],
-    icon: MdWork,
+    icon: BlackfortLogo,
     type: "work",
   },
   {
@@ -102,7 +105,7 @@ export const timelineData = [
       "Built mobile applications using React Native and Expo.",
       "Worked on event management system, IoT monitoring, and e-learning applications.",
     ],
-    icon: MdWork,
+    icon: DGSILogo,
     type: "work",
   },
   {
@@ -115,7 +118,7 @@ export const timelineData = [
       "Strengthened problem-solving and software design skills through academic projects.",
       "Gained practical experience building applications as part of coursework and projects.",
     ],
-    icon: MdSchool,
+    icon: URSLogo,
     type: "education",
   },
 ];

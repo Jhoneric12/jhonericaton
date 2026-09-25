@@ -3,6 +3,7 @@ import React from "react";
 import SectionTitle from "./SectionTitle";
 import { timelineData } from "@/data/projects";
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 const typeColors = {
   education: "bg-blue-400/10 text-blue-400 border-blue-400/30",
@@ -25,7 +26,7 @@ export default function Timeline() {
 
         <div className="flex flex-col gap-10">
           {timelineData.map((item, idx) => {
-            const Icon = item.icon;
+            // const Icon = item.icon;
             const isLeft = idx % 2 === 0;
 
             return (
@@ -75,7 +76,9 @@ export default function Timeline() {
                 {/* Center dot — desktop only */}
                 <div className="absolute left-1/2 hidden -translate-x-1/2 lg:flex items-center justify-center">
                   <div className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-accent-color bg-white shadow-md dark:bg-main-color">
-                    <Icon className="text-accent-color text-base" />
+                    <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-full border-2 border-accent-color bg-white shadow-md dark:bg-main-color">
+                      <Image src={item.icon} alt="Settings configuration icon" fill className="object-cover" />
+                    </div>
                   </div>
                 </div>
 

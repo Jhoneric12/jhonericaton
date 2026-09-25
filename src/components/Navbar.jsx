@@ -53,7 +53,7 @@ export default function Navbar() {
         initial={{ x: "100%" }}
         animate={{ x: isOpen ? 0 : "100%" }}
         transition={{ type: "tween", duration: 0.5 }}
-        className={`${isOpen ? "fixed h-screen bg-light-main-color dark:bg-main-color top-0 bottom-0 right-0 w-[70%] md:w-[60%] flex justify-center items-center shadow-xl z-40 blur-none" : "hidden"}`}
+        className={`${isOpen ? "portfolio-bg fixed h-screen bg-light-main-color dark:bg-main-color top-0 bottom-0 right-0 w-[70%] md:w-[60%] flex justify-center items-center shadow-xl z-40 blur-none" : "hidden"}`}
       >
         <div className="flex flex-col gap-10 text-center text-lg text-main-color dark:text-title-color">
           <Link onClick={handleOpenMenu} href={"#works"}>
@@ -69,7 +69,7 @@ export default function Navbar() {
             Contact
           </Link>
         </div>
-        <svg
+        {/* <svg
           onClick={handleOpenMenu}
           xmlns="http://www.w3.org/2000/svg"
           fill="none"
@@ -79,7 +79,7 @@ export default function Navbar() {
           className="w-6 h-6 absolute top-6 right-6 text-main-color dark:text-title-color"
         >
           <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
-        </svg>
+        </svg> */}
       </motion.div>
       <nav className="navbar flex items-center justify-between px-6 py-4 md:px-10 md:py-6 lg:px-16 lg:py-6 w-full fixed z-30 backdrop-blur-sm">
         <div className="w-auto h-auto">
@@ -109,7 +109,7 @@ export default function Navbar() {
             </Link>
           </div>
           <div className="flex items-center gap-4">
-            {isDark ? (
+            {/* {isDark ? (
               <svg
                 onClick={handleDarkMode}
                 xmlns="http://www.w3.org/2000/svg"
@@ -141,7 +141,7 @@ export default function Navbar() {
                   d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"
                 />
               </svg>
-            )}
+            )} */}
             <svg
               onClick={handleOpenMenu}
               xmlns="http://www.w3.org/2000/svg"
