@@ -69,7 +69,7 @@ export default function Navbar() {
             Contact
           </Link>
         </div>
-        {/* <svg
+        <svg
           onClick={handleOpenMenu}
           xmlns="http://www.w3.org/2000/svg"
           fill="none"
@@ -79,7 +79,7 @@ export default function Navbar() {
           className="w-6 h-6 absolute top-6 right-6 text-main-color dark:text-title-color"
         >
           <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
-        </svg> */}
+        </svg>
       </motion.div>
       <nav className="navbar flex items-center justify-between px-6 py-4 md:px-10 md:py-6 lg:px-16 lg:py-6 w-full fixed z-30 backdrop-blur-sm">
         <div className="w-auto h-auto">
