@@ -42,7 +42,7 @@ export default function Timeline() {
               >
                 {/* Card */}
                 <div className={`w-full xl:w-[calc(50%-2.5rem)] ${isLeft ? "xl:pr-8" : "xl:pl-8"}`}>
-                  <div className="group rounded-2xl border border-main-color/10 bg-white/40 p-5 shadow-sm backdrop-blur-sm transition-all duration-300 hover:border-accent-color/30 hover:shadow-md dark:border-title-color/10 dark:bg-white/5 dark:hover:border-accent-color/30">
+                  <div className="group border border-main-color/10 bg-white/40 p-5 shadow-sm backdrop-blur-sm transition-all duration-300 hover:border-accent-color/30 hover:shadow-md dark:border-accent-color/50 dark:bg-white/5">
                     {/* Type badge + year */}
                     <div className="mb-3 flex flex-wrap items-center gap-2">
                       <span

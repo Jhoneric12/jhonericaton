@@ -67,7 +67,7 @@ export default function AboutMe() {
             {infoList.map((item) => (
               <div
                 key={item.id}
-                className="rounded-xl border duration-300 transition-all hover:border-accent-color/30 hover:shadow-md dark:hover:border-accent-color/30 border-main-color/15 bg-white/40 p-4 backdrop-blur-sm dark:border-title-color/20 dark:bg-white/5"
+                className=" border duration-300 transition-all hover:border-accent-color/30 hover:shadow-md  border-main-color/15 bg-white/40 p-4 backdrop-blur-sm dark:border-accent-color/50 dark:bg-white/5"
               >
                 <h2 className="text-accent-color text-sm font-bold uppercase tracking-wide">{item.title}</h2>
                 <p className="text-main-color dark:text-title-color mt-1 text-sm leading-6">{item.description}</p>
@@ -78,7 +78,7 @@ export default function AboutMe() {
             {quickStats.map((item) => (
               <div
                 key={item.id}
-                className="rounded-xl border duration-300 transition-all hover:border-accent-color/30 hover:shadow-md dark:hover:border-accent-color/30 border-main-color/15 bg-white/40 p-4 backdrop-blur-sm dark:border-title-color/20 dark:bg-white/5"
+                className="border duration-300 transition-all hover:border-accent-color/30 hover:shadow-md bg-white/40 p-4 backdrop-blur-sm dark:border-accent-color/50 dark:bg-white/5"
               >
                 <h2 className="text-accent-color text-xl font-bold md:text-2xl">{item.value}</h2>
                 <p className="text-main-color dark:text-title-color text-sm leading-6">{item.label}</p>
@@ -102,7 +102,7 @@ export default function AboutMe() {
           viewport={{ once: true, margin: "-80px" }}
           variants={fadeRight}
         >
-          <div className="rounded-2xl border duration-300 transition-all hover:border-accent-color/30 hover:shadow-md dark:hover:border-accent-color/30 border-main-color/15 bg-white/45 p-6 shadow-sm backdrop-blur-sm dark:border-title-color/20 dark:bg-white/5">
+          <div className=" border duration-300 transition-all hover:border-accent-color/30 hover:shadow-md  border-main-color/15 bg-white/45 p-6 shadow-sm backdrop-blur-sm dark:border-accent-color/50 dark:bg-white/5">
             <h1 className="text-main-color dark:text-title-color text-lg font-bold md:text-xl">
               <span className="text-accent-color">What I focus</span> on today
             </h1>
@@ -120,7 +120,7 @@ export default function AboutMe() {
             <div className="mt-6 grid grid-cols-3 gap-5 sm:grid-cols-4 md:grid-cols-5 xl:grid-cols-4">
               {Technologies.map((tech) => (
                 <div
-                  className="flex min-h-[96px] flex-col items-center transition-all duration-300 justify-center gap-2 rounded-xl border border-main-color/10  bg-white/35 p-3 text-center hover:border-accent-color/30 hover:shadow-md dark:hover:border-accent-color/30 dark:border-title-color/15 dark:bg-white/5"
+                  className="flex min-h-[96px] flex-col items-center transition-all duration-300 justify-center gap-2  border border-main-color/10  bg-white/35 p-3 text-center hover:border-accent-color/30 hover:shadow-md  dark:border-accent-color/50 dark:bg-white/5"
                   key={tech.id}
                 >
                   <Image src={tech.icon} alt={tech.alt} width={36} height={36} className="h-9 w-9 object-contain" />
