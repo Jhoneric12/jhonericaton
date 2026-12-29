@@ -14,7 +14,7 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   const handleOpenMenu = () => {
-    // document.body.classList.add('blur-sm') t
+    // document.body.classList.add('blur-sm') tr
     setIsOpen(!isOpen);
   };
 
