@@ -14,7 +14,7 @@ const CONTACT_NUMBER = "Phone Number: +63 968 326 8687";
 
 export default function Footer() {
   return (
-    <footer id="contact" className="px-6 pt-12   py-4 md:px-10 lg:px-48">
+    <footer id="contact" className="px-6 pt-12 py-4 md:px-10 lg:px-48 w-full max-w-[120rem] mx-auto">
       <SectionTitle title={"Let's "} subTitle={"Connect"} />
       <motion.div
         className="flex flex-col items-center justify-center gap-4 text-center py-20"

@@ -39,7 +39,7 @@ export default function AboutMe() {
   ];
 
   return (
-    <section id="about-me" className="px-6 md:px-10 lg:px-48 py-10">
+    <section id="about-me" className="px-6 md:px-10 lg:px-48 py-10 w-full max-w-[120rem] mx-auto">
       <SectionTitle title={"About "} subTitle={"Me"} />
       <div className="grid w-full gap-14 py-12 lg:gap-16 xl:grid-cols-[1.2fr_0.8fr]">
         <motion.div

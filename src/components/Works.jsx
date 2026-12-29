@@ -13,7 +13,7 @@ import { SiAppstore, SiGoogleplay, SiHuawei } from "react-icons/si";
 
 export default function Works() {
   return (
-    <section id="works" className="px-6 md:px-10 lg:px-48">
+    <section id="works" className="px-6 md:px-10 lg:px-48 w-full max-w-[120rem] mx-auto">
       <SectionTitle title={"Some of my "} subTitle={"Works"} />
       <div className="py-16 flex flex-col gap-20">
         {Projects.map((project, idx) => (

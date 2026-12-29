@@ -17,7 +17,7 @@ const typeLabels = {
 
 export default function Timeline() {
   return (
-    <section id="timeline" className="px-6 md:px-10 lg:px-48 py-10">
+    <section id="timeline" className="px-6 md:px-10 lg:px-48 py-10 w-full max-w-[120rem] mx-auto">
       <SectionTitle title={"My "} subTitle={"Experience"} />
 
       <div className="relative mt-14">
